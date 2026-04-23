@@ -41,7 +41,7 @@ local trigger;trigger = hookfunction(re.FireServer, function(inst,...)
 	end
 end)
 
-warn("NoMoreAdonis activated, it is currently learning the behavior of the anti-cheat, please wait...")
+warn("Mooze anti cheat bypass activated, it is currently learning the behavior of the anti-cheat, please wait...")
 
 local timeout = os.clock()+60
 repeat task.wait(1) until learnedData or os.clock()>timeout
